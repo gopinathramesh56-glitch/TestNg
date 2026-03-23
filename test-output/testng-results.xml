@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="2" total="3" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-23T17:11:12 IST" name="Suite" finished-at="2026-03-23T17:11:12 IST" duration-ms="59">
+    <groups>
+      <group name="smoke">
+        <method signature="LearnAttribute2.signUp()[pri:0, instance:Sample.LearnAttribute2@38425407]" name="signUp" class="Sample.LearnAttribute2"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2026-03-23T17:11:12 IST" name="Test" finished-at="2026-03-23T17:11:12 IST" duration-ms="59">
+      <class name="Sample.LearnAttribute2">
+        <test-method signature="signUp()[pri:0, instance:Sample.LearnAttribute2@38425407]" started-at="2026-03-23T17:11:12 IST" name="signUp" finished-at="2026-03-23T17:11:12 IST" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signUp -->
+      </class> <!-- Sample.LearnAttribute2 -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
