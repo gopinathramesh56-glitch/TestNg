@@ -1,0 +1,20 @@
+<suite name="Suite" parallel="tests">
+
+    <parameter name="username" value="john"/>
+    <parameter name="password" value="demo"/>
+
+    <test name="ChromeTest">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="Sample.FaceBook"/>
+        </classes>
+    </test>
+
+    <test name="EdgeTest">
+        <parameter name="browser" value="edge"/>
+        <classes>
+            <class name="Sample.FaceBook"/>
+        </classes>
+    </test>
+
+</suite>

@@ -3,11 +3,12 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="Sample.Google">
+      <class name="listeners.TestngListenerDemo">
         <methods>
-          <include name="openGoogle"/>
+          <include name="testMethod3"/>
+          <include name="testMethod2"/>
         </methods>
-      </class> <!-- Sample.Google -->
+      </class> <!-- listeners.TestngListenerDemo -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

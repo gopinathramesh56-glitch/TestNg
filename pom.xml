@@ -8,8 +8,17 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <java.version>17</java.version>
   </properties>
-
+  
   <dependencies>
+  <dependency>
+    <groupId>org.testng</groupId>
+    <artifactId>testng</artifactId>
+    <version>7.9.0</version>
+    <scope>test</scope>
+</dependency>
+
+
+  
     <!-- Selenium Java (includes WebDriver and browser drivers bindings) -->
     <dependency>
       <groupId>org.seleniumhq.selenium</groupId>
